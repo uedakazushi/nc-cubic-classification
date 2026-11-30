@@ -28,6 +28,8 @@ GitHub main が現行ソースの正本。研究・保存の規則は [AGENTS.md
 | 計算・組版・点検の範囲 | [検証記録](research/cubic_classification_validation.json) |
 | 外部as4入力の仮定・固定SHA | [as4_imports.json](research/as4_imports.json) |
 
+引用した as4 の旧コミット SHA とファイルの SHA-256 は [出典台帳](research/as4_imports.json) に記載しています。元ファイルの取得手順は as4 側にあります。[固定参照の復元](https://github.com/uedakazushi/as4/blob/main/assets/migration/README.md#restore-historical-as4-inputs)
+
 ## 再現
 
 Python依存を揃え、リポジトリrootで実行する。
